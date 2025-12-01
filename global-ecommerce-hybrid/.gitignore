@@ -1,0 +1,39 @@
+# --- AIRFLOW ---
+airflow/logs/
+airflow/__pycache__/
+logs/
+*/__pycache__/
+
+# --- DAGs Cache ---
+dags/__pycache__/
+scripts/__pycache__/
+
+# --- PARQUET OUTPUT ---
+export_parquet/
+*.parquet
+
+# --- RAW DATA ---
+data/*.csv
+data/*.xlsx
+
+# --- PYTHON ---
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+venv/
+.venv/
+
+# --- EDITOR SETTINGS ---
+.vscode/
+.idea/
+*.iml
+
+# --- DOCKER ---
+*.pid
+*.log
+
+# --- ENVIRONMENT FILES ---
+.env
+*.env
+config/*.env
